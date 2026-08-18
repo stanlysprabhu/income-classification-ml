@@ -104,11 +104,8 @@ The preprocessing is implemented using scikit-learn pipelines.
 
 GitHub Repository:
 
-PASTE YOUR GITHUB LINK HERE
 
-Example:
-
-https://github.com/YOUR_USERNAME/adult-income-ml
+https://github.com/stanlysprabhu/income-classification-ml
 
 ---
 
